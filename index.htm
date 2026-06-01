@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transmisión Prioritaria</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(to bottom,#05070d,#0f172a);
+    color:white;
+    font-family:Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+    background-size:40px 40px;
+    opacity:.35;
+}
+
+.card{
+    position:relative;
+    z-index:2;
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(255,255,255,.08);
+}
+
+.logo{
+    font-size:14px;
+    letter-spacing:4px;
+    color:#ffd700;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:38px;
+    margin-bottom:15px;
+    color:#fff;
+}
+
+.message{
+    line-height:1.8;
+    font-size:18px;
+    color:#e5e7eb;
+}
+
+.highlight{
+    color:#ffd700;
+    font-weight:bold;
+}
+
+.ticket{
+    margin:30px auto;
+    padding:20px;
+    border:2px dashed #ffd700;
+    border-radius:20px;
+    max-width:500px;
+}
+
+.btn{
+    margin-top:25px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ffd700;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.footer{
+    margin-top:25px;
+    color:#cbd5e1;
+    font-style:italic;
+}
+
+.hidden{
+    display:none;
+}
+
+.response{
+    margin-top:25px;
+    font-size:20px;
+    color:#ffd700;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+
+<div class="logo">
+TRANSMISIÓN PRIORITARIA
+</div>
+
+<h1>Para Leo</h1>
+
+<div class="message">
+Se ha detectado una misión pendiente en una galaxia no tan lejana.<br><br>
+
+Una copiloto muy especial solicita la compañía de cierto ingeniero, futuro piloto, líder y experto en resolver problemas para una operación de alta importancia:
+</div>
+
+<div class="ticket">
+<h2>Operación: The Mandalorian</h2>
+
+<p>
+Incluye:
+<br> Tiempo juntos
+<br>Muchos abrazos
+<br> Cero preocupaciones
+<br> Una historia de Star Wars
+<br> Una persona que disfruta mucho estar contigo
+</p>
+
+<p>
+La fecha y hora serán determinadas por el comandante Leo.
+</p>
+</div>
+
+<button class="btn" onclick="acceptMission()">
+Elegiré la fecha
+</button>
+
+<div id="answer" class="response hidden">
+Misión aceptada.
+<br><br>
+La copiloto está muy emocionada de compartir esta aventura contigo.
+</div>
+
+<div class="footer">
+Porque antes de llegar a la cabina de un avión,
+hay muchos pequeños pasos que también cuentan.
+Y me gusta estar contigo en cada uno de ellos.
+</div>
+
+</div>
+
+<script>
+function acceptMission(){
+document.getElementById("answer").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
